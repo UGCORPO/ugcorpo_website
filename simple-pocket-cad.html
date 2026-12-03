@@ -128,34 +128,36 @@
       </p>
 
 
-      <!-- Windows PC版：β1 無料ダウンロード -->
+      <!-- Windows PC版：β2 無料ダウンロード -->
       <section class="spcad-pc-showcase" id="windows-version" aria-labelledby="spcad-pc-heading">
         <h2 class="spcad-pc-heading" id="spcad-pc-heading">Simple Poket CAD PC版</h2>
         <div class="spcad-pc-layout">
           <img src="images/spcad_pc_icon_red.png" alt="Simple Poket CAD PC版の赤いアイコン" class="spcad-pc-icon" loading="lazy" width="640" height="640">
           <div class="spcad-pc-content">
-            <span class="spcad-pc-status">Windows版・β1</span>
+            <span class="spcad-pc-status">Windows版・β2</span>
             <p>現場でも事務所でも。測量・作図・現場計算を、これひとつで。</p>
             <p>スマートフォン版の使い慣れたデザインを活かした、Windows PC・タブレット向けの2D・3D CADです。個人・法人を問わず、商用業務でも無料でご利用いただけます。</p>
             <ul class="spcad-pc-notes">
               <li>2D作図・3D表示・座標入力・測量計算</li>
               <li>SIMA・SFC・DXFの取り扱い、PDF関連機能</li>
               <li>マウス・タッチパッド・タッチ操作、縦横画面対応</li>
+              <li>図面の外部バックアップ・復元（.spcad形式）</li>
+              <li>複数点間の連続距離計測、水準測量・AS計算の履歴</li>
             </ul>
           </div>
         </div>
         <div class="spcad-pc-download">
           <h3 class="spcad-pc-subheading">Windows版 無料ダウンロード</h3>
           <dl class="spcad-pc-specs">
-            <dt>バージョン</dt><dd>β1（初回公開版）</dd>
+            <dt>バージョン</dt><dd>β2（v116）</dd>
             <dt>対応OS</dt><dd>Windows 11（64ビット）</dd>
             <dt>CPU</dt><dd>x64（Intel・AMD向け）／Windows 11 ARM64はx64互換機能を利用</dd>
-            <dt>動作確認</dt><dd>Snapdragon搭載Surfaceでx64版の起動・基本機能を確認。全機種での動作を保証するものではありません。</dd>
+            <dt>動作確認</dt><dd>β1ではSnapdragon搭載Surfaceでx64版の起動・基本機能を確認。β2を含め、全機種での動作を保証するものではありません。</dd>
             <dt>利用料金</dt><dd>無料（個人・商用利用可）</dd>
             <dt>配布形式</dt><dd>ZIP（インストーラー不要）</dd>
           </dl>
           <p class="spcad-pc-small">ダウンロード前に、下記の利用条件とβ版の注意事項をご確認ください。</p>
-          <a class="spcad-download-button" href="downloads/Simple_Poket_CAD_PC_x64_Beta1.zip" download>Windows版を無料ダウンロード ↓</a>
+          <a class="spcad-download-button" href="downloads/Simple_Poket_CAD_PC_x64_Beta2.zip" download>Windows版 β2を無料ダウンロード ↓</a>
           <p class="spcad-pc-caption">x64版・ZIP形式 ｜ 開発元 UG/CORPO</p>
         </div>
         <h3 class="spcad-pc-subheading">起動方法</h3>
@@ -165,18 +167,29 @@
           <li>EXE・DLL・dataフォルダーは同じ構成のまま保管してください。</li>
         </ol>
         <p class="spcad-pc-small">通常の起動にVS CodeやFlutterなどの開発環境は不要です。ランタイム不足の場合は <a class="spcad-pc-link" href="https://learn.microsoft.com/ja-jp/cpp/windows/latest-supported-vc-redist" target="_blank" rel="noopener noreferrer">Microsoft公式のVisual C++再頒布可能パッケージ（x64）</a> をご確認ください。電子署名がないため、発行元不明の警告が表示される場合があります。不審なファイルは実行しないでください。</p>
+        <h3 class="spcad-pc-subheading">β1からの更新方法</h3>
+        <p>更新前に重要な図面や座標のバックアップを行い、β2のZIPを旧版とは別のフォルダーに展開してください。旧版の保存データは削除せず、β2で図面を開けることを確認してからご利用ください。</p>
         <h3 class="spcad-pc-subheading" id="windows-terms">利用条件</h3>
         <div class="spcad-pc-terms">
           <p><strong>個人利用・商用利用ともに無料です。</strong> 自分で作成した図面・成果物は自由にご利用いただけます。</p>
           <p>独自部分の無断再配布・転載・販売や改変版の無断配布は禁止します。自己利用のための複製・バックアップは可能です。第三者ライブラリにはそれぞれのライセンスが適用され、そこで認められる権利を制限しません。</p>
           <p>ソースコードは非公開です。ソフトの紹介には公式ページのURLをご利用ください。</p>
-          <p><a class="spcad-pc-link" href="downloads/SPCAD_PC_Beta1_LICENSE.txt">利用条件の全文を読む（TXT）</a></p>
+          <p><a class="spcad-pc-link" href="downloads/SPCAD_PC_Beta2_LICENSE.txt">利用条件の全文を読む（TXT）</a></p>
           <p>Copyright © 2026 UG/CORPO（独自部分）</p>
         </div>
         <h3 class="spcad-pc-subheading">β版の注意事項・不具合報告</h3>
         <p>本ソフトはβ版です。重要な図面・座標は必ずバックアップし、距離・面積・測量計算などの結果は別の方法でも確認してから実務に使用してください。</p>
-        <p>不具合はOS・CPU・操作手順・エラー内容を添えて <a class="spcad-pc-link" href="mailto:utogcorpo@gmail.com?subject=Simple%20Poket%20CAD%20PC%20Beta1">UG/CORPOへメール</a> でお知らせください。機密図面や個人情報は送信しないようお願いします。</p>
+        <p>不具合はOS・CPU・操作手順・エラー内容を添えて <a class="spcad-pc-link" href="mailto:utogcorpo@gmail.com?subject=Simple%20Poket%20CAD%20PC%20Beta2">UG/CORPOへメール</a> でお知らせください。機密図面や個人情報は送信しないようお願いします。</p>
         <h3 class="spcad-pc-subheading">更新履歴</h3>
+        <p><strong>β2（v116）：機能追加・操作性改善</strong></p>
+        <ul class="spcad-pc-notes">
+          <li>保存図面の外部バックアップ・復元機能を追加（.spcad形式）。Android版v114と共通のバックアップ形式を採用。</li>
+          <li>削除・非表示時の通知を短縮。</li>
+          <li>水準測量・AS計算の入力保持と履歴機能を追加。</li>
+          <li>2D図面の最大拡大倍率を引き上げ。</li>
+          <li>複数点間の連続距離計測に対応（区間距離・合計距離）。</li>
+          <li>図面画面右下の本棚ボタンのクリック判定を修正。</li>
+        </ul>
         <p class="spcad-pc-small">β1：Windows向け初回公開版。スマートフォン版をベースに縦横画面およびPC操作へ対応。</p>
       </section>
 
